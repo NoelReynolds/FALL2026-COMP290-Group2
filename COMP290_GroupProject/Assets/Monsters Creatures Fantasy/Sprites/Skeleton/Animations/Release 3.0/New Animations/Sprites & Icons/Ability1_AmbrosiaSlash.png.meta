@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 8659582acb950844a82eac2727b476d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6776992333074248577
+    second: Ability1_AmbrosiaSlash_0
+  - first:
+      213: 1379768768672486979
+    second: Ability1_AmbrosiaSlash_1
+  - first:
+      213: -7143613924771756336
+    second: Ability1_AmbrosiaSlash_2
+  - first:
+      213: 8580477763283232827
+    second: Ability1_AmbrosiaSlash_3
+  - first:
+      213: -2883948160069923620
+    second: Ability1_AmbrosiaSlash_4
+  - first:
+      213: 6405438309806037352
+    second: Ability1_AmbrosiaSlash_5
+  - first:
+      213: -1509391008021485254
+    second: Ability1_AmbrosiaSlash_6
+  - first:
+      213: -3464086717807511435
+    second: Ability1_AmbrosiaSlash_7
+  - first:
+      213: -4651444148368007494
+    second: Ability1_AmbrosiaSlash_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 45
+        width: 62
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c409d016943f1a0800000000000000
+      internalID: -6776992333074248577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_1
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 45
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346d6e0826ce52310800000000000000
+      internalID: 1379768768672486979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 45
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d60271ebf8ccdc90800000000000000
+      internalID: -7143613924771756336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 42
+        width: 66
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38a2ab701bf31770800000000000000
+      internalID: 8580477763283232827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_4
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 45
+        width: 106
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc0460ad682af7d0800000000000000
+      internalID: -2883948160069923620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_5
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 45
+        width: 104
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869daae8430b4e850800000000000000
+      internalID: 6405438309806037352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_6
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 92
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39e5b310e09d0be0800000000000000
+      internalID: -1509391008021485254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_7
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 45
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5783fe1db771defc0800000000000000
+      internalID: -3464086717807511435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ability1_AmbrosiaSlash_8
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 45
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe94f30130c27fb0800000000000000
+      internalID: -4651444148368007494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ability1_AmbrosiaSlash_0: -6776992333074248577
+      Ability1_AmbrosiaSlash_1: 1379768768672486979
+      Ability1_AmbrosiaSlash_2: -7143613924771756336
+      Ability1_AmbrosiaSlash_3: 8580477763283232827
+      Ability1_AmbrosiaSlash_4: -2883948160069923620
+      Ability1_AmbrosiaSlash_5: 6405438309806037352
+      Ability1_AmbrosiaSlash_6: -1509391008021485254
+      Ability1_AmbrosiaSlash_7: -3464086717807511435
+      Ability1_AmbrosiaSlash_8: -4651444148368007494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
