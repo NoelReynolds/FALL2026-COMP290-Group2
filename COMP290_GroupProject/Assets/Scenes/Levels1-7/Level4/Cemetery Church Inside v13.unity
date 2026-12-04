@@ -4664,7 +4664,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &25016382
@@ -17113,7 +17113,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &99185011
@@ -23973,7 +23973,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &144893326
@@ -25209,7 +25209,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &151741202
@@ -27597,7 +27597,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &167230791
@@ -32034,7 +32034,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &187676833
@@ -33079,7 +33079,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &192796153
@@ -37900,7 +37900,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &222248757
@@ -39446,7 +39446,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &232632648
@@ -177689,7 +177689,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &370126839
@@ -182466,7 +182466,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &402561123
@@ -186753,7 +186753,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &431056516
@@ -198750,7 +198750,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &499235373
@@ -202882,10 +202882,12 @@ MonoBehaviour:
   meter: {fileID: 699647183}
   label: {fileID: 0}
   labelFormat: Ambrosia {0} / {1}
+  fillBar: {fileID: 0}
   smoothSpeed: 8
   fillImage: {fileID: 1637397097}
   flashColor: {r: 0.6738028, g: 0.042452812, b: 1, a: 1}
   flashDuration: 0.3
+  logBinding: 1
 --- !u!114 &526414815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217280,7 +217282,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &636738680
@@ -223156,7 +223158,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &679702491
@@ -226199,7 +226201,7 @@ MonoBehaviour:
   isPossessed: 1
   walkSpeed: 4
   runSpeed: 7
-  jumpForce: 10
+  jumpForce: 15
   groundLayer:
     serializedVersion: 2
     m_Bits: 256
@@ -226301,7 +226303,7 @@ MonoBehaviour:
     lunges: 1
     lungeDelay: 0.08
     lungeDuration: 0.15
-    lungeDistance: 1.75
+    lungeDistance: 4
     invulnerableDuringLunge: 1
     afterimages: 1
     afterimageInterval: 0.03
@@ -231050,7 +231052,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &719354207
@@ -251370,7 +251372,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &853334142
@@ -264430,7 +264432,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &911370355
@@ -267693,7 +267695,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &933901849
@@ -269534,7 +269536,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &947277704
@@ -271443,7 +271445,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &958177210
@@ -278487,7 +278489,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1007379529
@@ -278872,7 +278874,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1009289379
@@ -283503,7 +283505,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1042185886
@@ -284070,7 +284072,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1047624933
@@ -291247,7 +291249,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1094963812
@@ -297566,7 +297568,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1135769431
@@ -297837,7 +297839,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1138767308
@@ -299291,7 +299293,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1150138499
@@ -311018,7 +311020,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1232007189
@@ -335677,7 +335679,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1389539751
@@ -347751,7 +347753,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1477306303
@@ -351185,7 +351187,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1496283621
@@ -356792,7 +356794,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1537794315
@@ -362936,7 +362938,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1579789189
@@ -364436,7 +364438,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1590884738
@@ -384614,7 +384616,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1736440706
@@ -387080,7 +387082,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1757441215
@@ -423676,7 +423678,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &1994050317
@@ -440284,7 +440286,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostCollectable
   pointsPerPickup: 1
   ghostId: 
-  pickupSound: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: f474b02a86f4d444cbb6af52e64e4807, type: 3}
   pickupVolume: 1
   playerTag: Player
 --- !u!61 &2109281576
