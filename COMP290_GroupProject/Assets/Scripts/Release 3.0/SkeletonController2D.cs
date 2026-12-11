@@ -558,17 +558,47 @@ public class SkeletonController2D : MonoBehaviour
                 "Attack missed. No enemies detected. " +
                 "Check Attack Point, Attack Range, and Enemy Layer."
             );
-
             return;
         }
 
         HashSet<EnemyController2D> damagedEnemies =
             new HashSet<EnemyController2D>();
+        HashSet<BossController2D> damagedBosses =
+            new HashSet<BossController2D>();
+
+        bool foundDamageTarget = false;
 
         foreach (Collider2D hit in hits)
         {
             if (hit == null)
                 continue;
+
+            // Check bosses first, so a boss never receives both damage paths.
+            BossController2D boss =
+                hit.GetComponentInParent<BossController2D>();
+
+            if (boss != null)
+            {
+                if (boss.IsDead() || !damagedBosses.Add(boss))
+                    continue;
+
+                foundDamageTarget = true;
+                int healthBefore = boss.GetCurrentHealth();
+                boss.TakeDamage(damage);
+                int healthAfter = boss.GetCurrentHealth();
+
+                Debug.Log(
+                    "Skeleton attacked boss " + boss.name +
+                    ". Damage applied: " + (healthBefore - healthAfter) +
+                    ". Boss health: " + healthAfter +
+                    "/" + boss.GetMaxHealth() +
+                    (healthBefore == healthAfter
+                        ? " (no damage applied; check boss invulnerability)."
+                        : "."),
+                    boss
+                );
+                continue;
+            }
 
             EnemyController2D enemy =
                 hit.GetComponentInParent<EnemyController2D>();
@@ -579,11 +609,21 @@ public class SkeletonController2D : MonoBehaviour
             if (!damagedEnemies.Add(enemy))
                 continue;
 
+            foundDamageTarget = true;
             enemy.TakeDamage(damage);
 
             Debug.Log(
                 "Skeleton hit " + enemy.name +
                 " for " + damage + " damage."
+            );
+        }
+
+        if (!foundDamageTarget)
+        {
+            Debug.Log(
+                "Attack overlapped colliders but found no living " +
+                "EnemyController2D or BossController2D target. " +
+                "Check that the controller is on the collider object or a parent."
             );
         }
     }

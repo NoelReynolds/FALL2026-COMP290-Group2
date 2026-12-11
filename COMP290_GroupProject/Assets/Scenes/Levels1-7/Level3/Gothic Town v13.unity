@@ -53101,7 +53101,7 @@ MonoBehaviour:
   isPossessed: 1
   walkSpeed: 4
   runSpeed: 7
-  jumpForce: 15
+  jumpForce: 16
   groundLayer:
     serializedVersion: 2
     m_Bits: 256
@@ -53117,7 +53117,7 @@ MonoBehaviour:
   dieSound: {fileID: 8300000, guid: 58b01150fef2fbc4793d8cce0ad31295, type: 3}
   shieldSound: {fileID: 8300000, guid: b7b5a6156961bac44a67504d42ce6fcf, type: 3}
   soundEffectVolume: 1
-  maxHealth: 100
+  maxHealth: 300
   attackCooldown: 0.5
   attack1Damage: 10
   attack2Damage: 20
@@ -53484,7 +53484,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cca393476f53f64a8729757ca477e29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FallRecovery2D
-  fallTimeLimit: 5
+  fallTimeLimit: 3
   fallDamage: 20
 --- !u!82 &246162490
 AudioSource:
@@ -53792,6 +53792,7 @@ GameObject:
   - component: {fileID: 253468056}
   - component: {fileID: 253468055}
   - component: {fileID: 253468054}
+  - component: {fileID: 253468059}
   m_Layer: 9
   m_Name: KingBoss
   m_TagString: Untagged
@@ -53908,7 +53909,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController2D
   enemyType: 2
-  maxHealth: 300
+  maxHealth: 400
   patrolSpeed: 0
   chaseSpeed: 3
   patrolDistance: 3
@@ -54106,6 +54107,38 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.31161505, y: 0.8105484}
   m_EdgeRadius: 0
+--- !u!114 &253468059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 253468051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f431092109b54444bcfc74dbfbb5581, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingEnemyHealthBar2D
+  targetCollider: {fileID: 0}
+  barWidth: 1.8
+  barHeight: 0.18
+  verticalOffset: 0.25
+  horizontalOffset: 0
+  depthOffset: -0.05
+  healthColor: {r: 0.74509805, g: 0.15294118, b: 0.1882353, a: 1}
+  lostHealthColor: {r: 0.9137255, g: 0.67058825, b: 0.28235295, a: 1}
+  backgroundColor: {r: 0.14901961, g: 0.09411765, b: 0.11372549, a: 0.9607843}
+  borderColor: {r: 0.38725612, g: 0.06074228, b: 0.990566, a: 1}
+  textColor: {r: 1, g: 1, b: 1, a: 1}
+  showHealthNumbers: 1
+  showName: 1
+  displayName: KingBoss
+  labelFont: {fileID: 12800000, guid: de2a7e66419fb574d8202282964aa74d, type: 3}
+  damageTrailSpeed: 0.9
+  hideUntilDamaged: 0
+  hideOnDeath: 1
+  sortingLayer: Default
+  sortingOrder: 100
 --- !u!1 &253502094
 GameObject:
   m_ObjectHideFlags: 0

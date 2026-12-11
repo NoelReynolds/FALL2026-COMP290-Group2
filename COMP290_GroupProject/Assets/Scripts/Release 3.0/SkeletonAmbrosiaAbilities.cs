@@ -173,7 +173,8 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
     [SerializeField] private bool requireUnlock = true;
 
     [Header("Attacks")]
-    [SerializeField] private AttackAbility ambrosiaSlash = new AttackAbility
+    [SerializeField]
+    private AttackAbility ambrosiaSlash = new AttackAbility
     {
         abilityName = "Ambrosia Slash",
         move = AmbrosiaMove.Slash,
@@ -192,7 +193,8 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
         hitRadius = 1.2f
     };
 
-    [SerializeField] private AttackAbility wraithLunge = new AttackAbility
+    [SerializeField]
+    private AttackAbility wraithLunge = new AttackAbility
     {
         abilityName = "Wraith Lunge",
         move = AmbrosiaMove.WraithLunge,
@@ -218,7 +220,8 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
         hitRadius = 1.3f
     };
 
-    [SerializeField] private AttackAbility bansheeShriek = new AttackAbility
+    [SerializeField]
+    private AttackAbility bansheeShriek = new AttackAbility
     {
         abilityName = "Banshee Shriek",
         move = AmbrosiaMove.BansheeShriek,
@@ -241,7 +244,8 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
         effectHitScale = new Vector2(0.9f, 0.8f)
     };
 
-    [SerializeField] private AttackAbility ambrosiaEruption = new AttackAbility
+    [SerializeField]
+    private AttackAbility ambrosiaEruption = new AttackAbility
     {
         abilityName = "Ambrosia Eruption",
         move = AmbrosiaMove.Eruption,
@@ -440,8 +444,8 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
     private void TryStartAttack(AttackAbility a)
     {
         if (!IsAllowed(a.move)) return;
-        if (Time.time < a.readyTime) return;          
-        if (!meter.TrySpend(a.ambrosiaCost)) return;   
+        if (Time.time < a.readyTime) return;
+        if (!meter.TrySpend(a.ambrosiaCost)) return;
 
         currentAttack = a;
         attackRoutine = StartCoroutine(AttackRoutine(a));
@@ -783,21 +787,53 @@ public class SkeletonAmbrosiaAbilities : MonoBehaviour
 
     private int DamageEnemies(Collider2D[] found, int damage)
     {
-        if (damage <= 0) return 0;
+        if (damage <= 0 || found == null) return 0;
 
         var damaged = new HashSet<EnemyController2D>();
+        var checkedBosses = new HashSet<BossController2D>();
+        int bossesDamaged = 0;
 
         foreach (Collider2D hit in found)
         {
             if (hit == null) continue;
 
+            // Check the final boss first. Multiple colliders on the same
+            // boss must not multiply the damage from one hit or aura tick.
+            BossController2D boss = hit.GetComponentInParent<BossController2D>();
+            if (boss != null)
+            {
+                if (boss.IsDead() || !checkedBosses.Add(boss)) continue;
+
+                int before = boss.GetCurrentHealth();
+                boss.TakeDamage(damage);
+                int applied = before - boss.GetCurrentHealth();
+
+                // The boss controller still decides whether damage is allowed
+                // (including dialogue lock, roll and phase invulnerability).
+                if (applied > 0)
+                {
+                    bossesDamaged++;
+                    Debug.Log("Ambrosia hit " + boss.name + " for " + applied +
+                              " damage. Health: " + boss.GetCurrentHealth() +
+                              "/" + boss.GetMaxHealth(), boss);
+                }
+                else
+                {
+                    Debug.Log("Ambrosia hit " + boss.name +
+                              " but no damage was applied (boss damage protection).", boss);
+                }
+                continue;
+            }
+
+            // Preserve the existing regular enemy behavior.
             EnemyController2D enemy = hit.GetComponentInParent<EnemyController2D>();
             if (enemy == null || enemy.IsDead() || !damaged.Add(enemy)) continue;
 
             enemy.TakeDamage(damage);
         }
 
-        return damaged.Count;
+        // AttackRoutine uses this count to decide whether to play hit audio.
+        return damaged.Count + bossesDamaged;
     }
 
     private Vector2 GetWorldPoint(Vector2 offset)
