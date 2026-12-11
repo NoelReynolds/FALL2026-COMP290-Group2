@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -7,11 +8,12 @@ using UnityEngine;
 public class SkeletonController2D : MonoBehaviour
 {
     public bool isPossessed = true;
+    public bool isInSecondChance = false;
     private readonly float ghostTransformDelay = 1f;
     private float ghostTransformTick = 0;
     private float skelGravHolder;
     private float verticalInput;
-    private float ghostMoveSpeed = 3f;
+    //private float ghostMoveSpeed = 3f;
 
     [Header("Movement")]
     [SerializeField] private float walkSpeed = 4f;
@@ -314,6 +316,12 @@ public class SkeletonController2D : MonoBehaviour
                 horizontalInput * currentSpeed,
                 verticalInput * currentSpeed
             );
+        }
+
+        if (GetAltarDetection() && isInSecondChance)
+        {
+            Heal((int)MathF.Floor(maxHealth/5));
+            ToggleSecondChance();
         }
     }
 
@@ -716,7 +724,8 @@ public class SkeletonController2D : MonoBehaviour
             // Die() plays the death sound for a fatal hit.
             // This avoids playing the regular damage sound
             // at the same time as the death sound.
-            Die();
+            if (!isInSecondChance) ToggleSecondChance();
+            else Die();
         }
         else
         {
@@ -727,6 +736,14 @@ public class SkeletonController2D : MonoBehaviour
             // Play the regular damage sound for non-fatal hits.
             PlaySound(takeDamageSound);
         }
+    }
+
+    private void ToggleSecondChance()
+    {
+        isInSecondChance = !isInSecondChance;
+
+        if (isInSecondChance && isPossessed) isPossessed = false;
+        else isPossessed = true;
     }
 
     private void ApplyKnockback(Vector2 sourcePosition)
@@ -971,5 +988,17 @@ public class SkeletonController2D : MonoBehaviour
 
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(hitPosition, attackRange);
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("ReaperAttack"))
+        {
+            if (!isInSecondChance || isDead)
+                return;
+
+            Vector2 sourcePos = other.transform.root.position;
+            TakeDamage(1, sourcePos);
+        }
     }
 }
