@@ -104224,7 +104224,7 @@ PrefabInstance:
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1711006622}
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: bestTime
       value: 
@@ -120031,8 +120031,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2917319706045940980, guid: 8928303b96752ba4ab821ab8a64d80ae, type: 3}
       propertyPath: m_text
-      value: This is it! Slay the wizard and save your soul! Don't let anyone stand
-        in your way!
+      value: The mouth of a demonic beast waits ahead. Long since slain, you can
+        feel your hunger pulling you inside...
       objectReference: {fileID: 0}
     - target: {fileID: 2917319706045940980, guid: 8928303b96752ba4ab821ab8a64d80ae, type: 3}
       propertyPath: m_fontAsset
@@ -280162,6 +280162,7 @@ GameObject:
   - component: {fileID: 1711006624}
   - component: {fileID: 1711006623}
   - component: {fileID: 1711006622}
+  - component: {fileID: 1711006634}
   m_Layer: 0
   m_Name: Skeleton
   m_TagString: Player
@@ -280182,6 +280183,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkeletonController2D
   isPossessed: 1
+  isInSecondChance: 0
   walkSpeed: 4
   runSpeed: 7
   jumpForce: 16
@@ -280769,6 +280771,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1711006634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711006621}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54dc43b6a3278da4982ecfb2423c7c20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReaperSpawner
+  reaperPrefab: {fileID: 7658396074519095358, guid: eb8c6de35242b1b4191622054178c5e4, type: 3}
+  maxReaperCount: 3
+  player: {fileID: 1711006621}
+  reapers: []
 --- !u!1 &1711109782
 GameObject:
   m_ObjectHideFlags: 0

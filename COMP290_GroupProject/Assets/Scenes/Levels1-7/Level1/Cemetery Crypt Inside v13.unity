@@ -53876,7 +53876,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ReaperSpawner
   reaperPrefab: {fileID: 7658396074519095358, guid: eb8c6de35242b1b4191622054178c5e4, type: 3}
   maxReaperCount: 3
-  player: {fileID: 0}
+  player: {fileID: 1276890086}
   reapers: []
 --- !u!1001 &1285316753
 PrefabInstance:
@@ -53897,7 +53897,7 @@ PrefabInstance:
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1276890087}
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: bestTime
       value: 

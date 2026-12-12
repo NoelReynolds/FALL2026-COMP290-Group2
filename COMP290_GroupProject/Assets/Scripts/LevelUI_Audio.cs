@@ -14,6 +14,9 @@ public class LevelUI_Audio : MonoBehaviour
     [SerializeField] private AudioClip level2BGM;
     [SerializeField] private AudioClip level3BGM;
     [SerializeField] private AudioClip level4BGM;
+    [SerializeField] private AudioClip level5BGM;
+    [SerializeField] private AudioClip level6BGM;
+    [SerializeField] private AudioClip level7BGM;
     [SerializeField] private AudioClip endingBGM;
     [SerializeField] private AudioClip gameOverBGM;
 
@@ -90,6 +93,27 @@ public class LevelUI_Audio : MonoBehaviour
         else if (sceneName == "Cemetery Church Inside v13")
         {
             bgmSource.clip = level4BGM;
+            bgmSource.Play();
+            objectiveText.SetActive(true);
+            StartCoroutine(DisableUI(uiUpTime));
+        }
+        else if (sceneName == "Gothic ForestSwamp v10")
+        {
+            bgmSource.clip = level5BGM;
+            bgmSource.Play();
+            objectiveText.SetActive(true);
+            StartCoroutine(DisableUI(uiUpTime));
+        }
+        else if (sceneName == "Gothic Wasteland v8")
+        {
+            bgmSource.clip = level6BGM;
+            bgmSource.Play();
+            objectiveText.SetActive(true);
+            StartCoroutine(DisableUI(uiUpTime));
+        }
+        else if (sceneName == "Gothic LivingTissue v8")
+        {
+            bgmSource.clip = level7BGM;
             bgmSource.Play();
             objectiveText.SetActive(true);
             StartCoroutine(DisableUI(uiUpTime));

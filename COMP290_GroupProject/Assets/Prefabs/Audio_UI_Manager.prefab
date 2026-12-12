@@ -50,6 +50,10 @@ MonoBehaviour:
   level1BGM: {fileID: 8300000, guid: af4db8a653fb9674680fdb1f0d9b4830, type: 3}
   level2BGM: {fileID: 8300000, guid: 3cc2ab088767fea468cd1a734f66103a, type: 3}
   level3BGM: {fileID: 8300000, guid: 5c5f9b78f89edf54b89f74448fe67fe0, type: 3}
+  level4BGM: {fileID: 8300000, guid: 348c2a127e5120a469a37785098e6d24, type: 3}
+  level5BGM: {fileID: 8300000, guid: b8be5ebd78161f843a4edaf3fe4c7c64, type: 3}
+  level6BGM: {fileID: 8300000, guid: dbfb205af525d9648a5afcd3d0acf6a7, type: 3}
+  level7BGM: {fileID: 8300000, guid: dc7f23838d4c1204985dc176e85a3acb, type: 3}
   endingBGM: {fileID: 8300000, guid: 51c43c70064ff2b45ac40aa4d6f3f971, type: 3}
   gameOverBGM: {fileID: 8300000, guid: f84e3935a3ccc4e419e245ae99e875e3, type: 3}
   bgmSource: {fileID: 0}

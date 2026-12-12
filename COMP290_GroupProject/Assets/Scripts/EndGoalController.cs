@@ -30,13 +30,13 @@ public class EndGoalController : MonoBehaviour
         UnityEngine.SceneManagement.Scene scene = SceneManager.GetActiveScene();
         string openScene = scene.name; // Checking which level is open
 
-        if(openScene == "Gothic Town v13" || openScene == "Cemetery Church Inside v13")
+        if(openScene == "Cemetery Crypt Inside v13" || openScene == "Cemetery Outside v14")
         {
-            timeLeft = 500f; // Give more time to later levels
+            timeLeft = 300f;
         }
         else
         {
-            timeLeft = 300f;
+            timeLeft = 500f; // Later levels get more time
         }
     }
 
@@ -80,6 +80,18 @@ public class EndGoalController : MonoBehaviour
                     StartCoroutine(WinScreen(winTime, "Cemetery Church Inside v13"));
                 }
                 if(openScene == "Cemetery Church Inside v13")
+                {
+                    StartCoroutine(WinScreen(winTime, "Gothic ForestSwamp v10"));
+                }
+                if (openScene == "Gothic ForestSwamp v10")
+                {
+                    StartCoroutine(WinScreen(winTime, "Gothic Wasteland v8"));
+                }
+                if (openScene == "Gothic Wasteland v8")
+                {
+                    StartCoroutine(WinScreen(winTime, "Gothic LivingTissue v8"));
+                }
+                if (openScene == "Gothic LivingTissue v8")
                 {
                     StartCoroutine(WinScreen(winTime, "EndScreen"));
                 }

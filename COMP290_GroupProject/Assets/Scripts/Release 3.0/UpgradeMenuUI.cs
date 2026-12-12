@@ -95,7 +95,7 @@ public class UpgradeMenuUI : MonoBehaviour
     [Header("Testing")]
     [Tooltip("In the editor only: free ghost points given once when you press Play, " +
              "so you can try buying. Leave at 0 to test with real collectables.")]
-    [SerializeField] private int editorTestPoints = 0;
+    private int editorTestPoints = 0;
 
     private class Card
     {

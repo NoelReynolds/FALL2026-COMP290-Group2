@@ -226163,6 +226163,7 @@ GameObject:
   - component: {fileID: 699647183}
   - component: {fileID: 699647185}
   - component: {fileID: 699647184}
+  - component: {fileID: 699647195}
   m_Layer: 0
   m_Name: Skeleton
   m_TagString: Player
@@ -226199,6 +226200,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkeletonController2D
   isPossessed: 1
+  isInSecondChance: 0
   walkSpeed: 4
   runSpeed: 7
   jumpForce: 16
@@ -226770,6 +226772,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &699647195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699647182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54dc43b6a3278da4982ecfb2423c7c20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReaperSpawner
+  reaperPrefab: {fileID: 7658396074519095358, guid: eb8c6de35242b1b4191622054178c5e4, type: 3}
+  maxReaperCount: 3
+  player: {fileID: 699647182}
+  reapers: []
 --- !u!1 &700040013
 GameObject:
   m_ObjectHideFlags: 0
@@ -318173,7 +318191,7 @@ PrefabInstance:
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 699647184}
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: bestTime
       value: 
@@ -318208,11 +318226,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4422124600032823278, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1928.58
+      value: 1998.4
       objectReference: {fileID: 0}
     - target: {fileID: 4422124600032823278, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 563
+      value: 117
       objectReference: {fileID: 0}
     - target: {fileID: 4422124600032823278, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: m_LocalPosition.z

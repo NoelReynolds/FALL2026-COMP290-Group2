@@ -59,4 +59,19 @@ public class MenuController : MonoBehaviour
     {
         SceneManager.LoadScene("Cemetery Church Inside v13");
     }
+
+    public void Level5Click()
+    {
+        SceneManager.LoadScene("Gothic ForestSwamp v10");
+    }
+
+    public void Level6Click()
+    {
+        SceneManager.LoadScene("Gothic Wasteland v8");
+    }
+
+    public void Level7Click()
+    {
+        SceneManager.LoadScene("Gothic LivingTissue v8");
+    }
 }

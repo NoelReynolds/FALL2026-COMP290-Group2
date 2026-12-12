@@ -13721,6 +13721,7 @@ GameObject:
   - component: {fileID: 89497083}
   - component: {fileID: 89497082}
   - component: {fileID: 89497085}
+  - component: {fileID: 89497086}
   m_Layer: 0
   m_Name: Skeleton
   m_TagString: Player
@@ -14017,7 +14018,7 @@ Transform:
   m_GameObject: {fileID: 89497072}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3539, y: 519.6, z: 0}
+  m_LocalPosition: {x: 2084.87, y: 515.69, z: 0}
   m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14296,6 +14297,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkeletonController2D
   isPossessed: 1
+  isInSecondChance: 0
   walkSpeed: 4
   runSpeed: 7
   jumpForce: 16
@@ -14328,6 +14330,22 @@ MonoBehaviour:
   knockbackForce: 5.5
   knockbackDuration: 0.25
   knockbackDeceleration: 16
+--- !u!114 &89497086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 89497072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54dc43b6a3278da4982ecfb2423c7c20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReaperSpawner
+  reaperPrefab: {fileID: 7658396074519095358, guid: eb8c6de35242b1b4191622054178c5e4, type: 3}
+  maxReaperCount: 3
+  player: {fileID: 89497072}
+  reapers: []
 --- !u!1 &90039940
 GameObject:
   m_ObjectHideFlags: 0
@@ -116633,7 +116651,7 @@ PrefabInstance:
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 89497085}
     - target: {fileID: 1743152523915549027, guid: 566b4372955d35e45a586cebeb1ce5ce, type: 3}
       propertyPath: bestTime
       value: 
@@ -135078,8 +135096,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2917319706045940980, guid: 8928303b96752ba4ab821ab8a64d80ae, type: 3}
       propertyPath: m_text
-      value: This is it! Slay the wizard and save your soul! Don't let anyone stand
-        in your way!
+      value: 'This is the end. If you wish to
+
+        be freed from this hunger,
+        you
+
+        must slay that which stirs the
+
+        darkness inside you.'
       objectReference: {fileID: 0}
     - target: {fileID: 2917319706045940980, guid: 8928303b96752ba4ab821ab8a64d80ae, type: 3}
       propertyPath: m_fontAsset
