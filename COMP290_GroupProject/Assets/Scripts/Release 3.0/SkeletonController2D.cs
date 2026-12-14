@@ -157,6 +157,11 @@ public class SkeletonController2D : MonoBehaviour
         if (input == null)
             input = gameObject.AddComponent<SkeletonInput>();
 
+        if (GetComponent<GhostPhase>() == null) gameObject.AddComponent<GhostPhase>();
+        if (GetComponent<GhostPull>() == null) gameObject.AddComponent<GhostPull>();
+        if (GetComponent<GhostFormFX>() == null) gameObject.AddComponent<GhostFormFX>();
+        if (GetComponent<GhostBolt>() == null) gameObject.AddComponent<GhostBolt>();
+
         skelGravHolder = rb.gravityScale;
 
         if (animator == null)
