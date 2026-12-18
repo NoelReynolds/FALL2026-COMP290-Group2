@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6101072396015516699
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2887047328964081288}
+  - component: {fileID: 5974538814416994247}
+  m_Layer: 0
+  m_Name: UpgradeMenu
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2887047328964081288
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6101072396015516699}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 3635.7, y: 522.58, z: 0}
+  m_LocalScale: {x: 16, y: 16, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5974538814416994247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6101072396015516699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a66e228cfc1fc4ca3e984d975eec59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeMenuUI
+  openKey: 9
+  openButton: 337
+  pauseGameWhileOpen: 1
+  upgrades:
+  - move: 0
+    displayName: Ambrosia Slash
+    description: A quick, cheap rake of violet claws. Your reliable opener.
+    controls: E   |   RB + X
+    cost: 25
+    icon: {fileID: -8584988803600673239, guid: 07d4bf373958a6640a291e2af49a12e7, type: 3}
+  - move: 4
+    displayName: Ambrosia Nova
+    description: A spectral barrier. Walk while it blocks everything and burns nearby
+      enemies. Drains ambrosia.
+    controls: Ctrl   |   LB + RB (hold)
+    cost: 25
+    icon: {fileID: 955202295924713620, guid: 4f597cce97bf68b4c8359d6c3cc5be8b, type: 3}
+  - move: 1
+    displayName: Wraith Lunge
+    description: Dash through enemies as a shadow. Nothing can touch you mid-lunge.
+    controls: R   |   RB + Y
+    cost: 25
+    icon: {fileID: 6251036058494118471, guid: 34a99d1b90115934c9b31b03e00af35d, type: 3}
+  - move: 2
+    displayName: Banshee Shriek
+    description: A screaming skull and waves of sound tear forward, hitting everything
+      in reach.
+    controls: F   |   RB + B
+    cost: 25
+    icon: {fileID: -5879441466533725735, guid: 6a0163434fd866f45bb5377f5d9f5841, type: 3}
+  - move: 3
+    displayName: Ambrosia Eruption
+    description: Barbed tendrils claw up from the grave. Multi-hit, and nothing can
+      stagger you.
+    controls: C   |   RB + A
+    cost: 50
+    icon: {fileID: 9112219911730549784, guid: fbe493f957f55f54ba17281bb8db1445, type: 3}
+  lockIcon: {fileID: -7582604050221777724, guid: 251ea6837ea4fdf4ba8bea35a7ddb914, type: 3}
+  title: SOUL ALTAR
+  subtitle: Spend ghost points to unlock ambrosia moves
+  dimColor: {r: 0, g: 0, b: 0, a: 0.78}
+  windowColor: {r: 0.07, g: 0.03, b: 0.12, a: 0.97}
+  cardColor: {r: 0.13, g: 0.055, b: 0.2, a: 1}
+  cardUnlockedColor: {r: 0.2, g: 0.09, b: 0.32, a: 1}
+  accentColor: {r: 0.7, g: 0.43, b: 1, a: 1}
+  textColor: {r: 0.9, g: 0.84, b: 1, a: 1}
+  descriptionColor: {r: 0.74, g: 0.67, b: 0.84, a: 1}
+  needColor: {r: 1, g: 0.47, b: 0.55, a: 1}
+  lockedIconTint: {r: 0.28, g: 0.22, b: 0.36, a: 1}
+  buttonNormal: {r: 0.31, g: 0.14, b: 0.51, a: 1}
+  buttonHover: {r: 0.55, g: 0.27, b: 0.84, a: 1}
+  buttonPressed: {r: 0.23, g: 0.1, b: 0.39, a: 1}
+  buttonDisabled: {r: 0.17, g: 0.13, b: 0.23, a: 1}
+  openSound: {fileID: 8300000, guid: b83bf8726a7fac349a54389f0c57cda6, type: 3}
+  buySound: {fileID: 8300000, guid: c5cb2ac29e89dbf43a9b644caaad45e6, type: 3}
+  errorSound: {fileID: 8300000, guid: 1ed8fb76fc64e4e46847348138782234, type: 3}
+  soundVolume: 1
+  editorTestPoints: 0
